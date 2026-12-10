@@ -10,7 +10,6 @@ Petit depot d'exercices Git realise dans le cadre du cours CDP.
 
 - `third` : branche principale de travail (branche par defaut sur GitHub).
 - `master`, `premier`, `second` : branches d'exercice.
-- `demo-conflit-a`, `demo-conflit-b` : exercice de conflit de fusion (conflit cree puis resolu dans `demo-conflit-a`).
 
 ## Depot GitHub
 
